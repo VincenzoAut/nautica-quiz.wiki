@@ -1,6 +1,6 @@
 Welcome to the nautica-quiz wiki!
 
-# 🗺️ Roadmap di Sviluppo - NauticaApp Pro
+# 🗺️ Roadmap di Sviluppo - Patente Nautica App Pro
 
 Questa pagina traccia l'evoluzione del simulatore, dalle prime versioni alpha fino all'attuale versione stabile con intelligenza artificiale.
 
